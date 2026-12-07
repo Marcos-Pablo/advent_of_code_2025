@@ -19,7 +19,7 @@ pub fn run() {
 
     loop {
         println!("Type \"q\" to quit");
-        print!("Select the day you want to solve (1-25): ");
+        print!("Select the day you want to solve (1-12): ");
         io::stdout().flush().unwrap();
 
         input.clear();
@@ -35,7 +35,7 @@ pub fn run() {
         let day: u8 = match input.trim().parse() {
             Ok(num) if (1..=25).contains(&num) => num,
             _ => {
-                println!("Type a valid number between 1 and 25 or \"q\" to quit");
+                println!("Type a valid number between 1 and 12 or \"q\" to quit");
                 continue;
             }
         };
